@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+
+h1 {
+    font-family: "Times New Roman", serif;
+    margin-bottom: 20px;
+}
+
+.contenedor-tabla {
+    border-width: 4px;
+    border-style: dotted;
+    border-color: black;
+    padding: 10px;
+    display: inline-block;
+}
+
+table {
+    border-spacing: 10px; 
+    border-collapse: separate; 
+    width: 100%;
+}
+
+th, td {
+    width: 120px;
+    height: 60px;
+    text-align: center;
+    
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 15px;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    
+    color: black;
+    font-weight: normal;
+}
+
+th, .bloque-hora {
+    background-color: #333333;
+    color: white;
+    font-weight: bold;
+}
+
+.estudiar-azul, .estudiar-claro, .clases-tarde {
+    border-radius: 25px; 
+}
+
+.estudiar-azul { background-color: #0055ff; }
+.estudiar-claro { background-color: #e0faff; }
+.clases-tarde { background-color: #0d5aff; }
+
+tr:nth-child(even) {
+    background-color: #D6EEEE;
+}
+
+tr:hover {
+    background-color: #D6EEEE;
+    cursor: pointer;
+}
